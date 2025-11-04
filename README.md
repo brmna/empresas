@@ -1,3 +1,23 @@
+# 🧠 Software Directory
+
+A web application to search for information about software development companies.
+
+---
+
+## 🏢 Companies you can search for
+
+- Bitpointer  
+- Sasoftco  
+- Droi  
+- Punto Software  
+- Software Villavicencio  
+- Enciso Systems  
+- Prosoft  
+- Grupo Empresarial Cato S.A.S  
+- Guru  
+- Parquesoft
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
